@@ -1,0 +1,10 @@
+node_modules
+.env
+dist
+coverage
+npm-debug.log*
+*.log
+.mongodb-data
+.mongodb-log
+.vercel
+.DS_Store
